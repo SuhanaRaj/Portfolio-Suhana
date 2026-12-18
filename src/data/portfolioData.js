@@ -72,18 +72,18 @@ const portfolioData = {
     title: 'Skills',
     description: 'Languages, frameworks and tools I work with.',
     groups: [
-      { title: 'Languages', icon: 'Code2', items: ['C', 'C++', 'Python', 'JavaScript', 'HTML', 'CSS', 'Solidity'] },
+      { title: 'Languages', icon: 'Code2', items: ['C', 'C++', 'Python', 'JavaScript', 'HTML', 'CSS'] },
       {
         title: 'Frameworks & libraries',
         icon: 'Layers',
-        items: ['React.js', 'Node.js', 'Express.js', 'Web3.js', 'Ethers.js', 'Hardhat', 'Socket.io'],
+        items: ['React.js', 'Node.js', 'Express.js', 'Socket.io', 'Ultralytics YOLO', 'OpenCV', 'PyTorch', 'FastAPI', 'NumPy'],
       },
       {
         title: 'Cloud & infrastructure',
         icon: 'Cloud',
         items: ['AWS (Cloud Practitioner)', 'Cloud Operations (Associate-level preparation)'],
       },
-      { title: 'Developer tools', icon: 'Wrench', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Docker', 'MetaMask'] },
+      { title: 'Developer tools', icon: 'Wrench', items: ['Git', 'GitHub', 'VS Code', 'Postman', 'Docker', 'Google Colab', 'Jupyter Notebook'] },
       { title: 'Databases', icon: 'Database', items: ['MongoDB'] },
       {
         title: 'Core concepts',
